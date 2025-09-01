@@ -17,7 +17,8 @@ def times(x, y):
 print(add(2, 5))
 print(subtract(2, 5))
 print(times(2, 5))
-print(times(2, 5))
+print(divide(2, 5))
+
 
 
 
